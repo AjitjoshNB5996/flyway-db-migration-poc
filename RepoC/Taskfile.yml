@@ -1,0 +1,18 @@
+version: '3'
+
+tasks:
+  migrate:flyway:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - flyway migrate -configFiles=flyway.conf
+  
+  clean:flyway:
+    desc: Clean the sql tables
+    cmds:
+      - flyway clean -configFiles=flyway.conf
+  
+  sqlite:open:
+    desc: Open SQLite DB in CLI
+    cmds:
+      - cd ..
+      - sqlite3 databases/poc_combined.db

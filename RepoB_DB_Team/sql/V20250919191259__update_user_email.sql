@@ -1,0 +1,1 @@
+UPDATE users SET email = 'alice@newdomain.com' WHERE name = 'Alice';

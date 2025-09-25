@@ -1,0 +1,92 @@
+version: '3'
+
+tasks:
+  flyway-migrate:eh-dev:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/eh && pwd && flyway migrate -configFiles=flyway-dev.conf
+
+  flyway-clean:eh-dev:
+    desc: Run Flyway Clean (schema)
+    cmds:
+      - cd ./database/eh && pwd && flyway clean -configFiles=flyway-dev.conf
+
+  flyway-rollback:eh-dev:
+    desc: Run Flyway rollback
+    cmds:
+      - cd ./database/eh && pwd && flyway clean -configFiles=flyway-dev.conf
+
+  flyway-migrate:eh-sit:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/eh && pwd && flyway migrate -configFiles=flyway-sit.conf
+  
+  flyway-migrate:eh-stg:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/eh && pwd && flyway migrate -configFiles=flyway-stg.conf
+
+  flyway-migrate:eh-prod:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/eh && pwd && flyway migrate -configFiles=flyway-prod.conf
+  
+  flyway-migrate:nh-dev:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/nh && pwd && flyway migrate -configFiles=flyway-dev.conf
+  
+  flyway-migrate:nh-sit:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/nh && pwd && flyway migrate -configFiles=flyway-sit.conf
+  
+  flyway-migrate:nh-stg:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/nh && pwd && flyway migrate -configFiles=flyway-stg.conf
+
+  flyway-migrate:nh-prod:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/nh && pwd && flyway migrate -configFiles=flyway-prod.conf
+
+  flyway-clean:eh-dev:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/eh && pwd && flyway clean -configFiles=flyway-dev.conf
+
+  flyway-clean:eh-sit:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/eh && pwd && flyway clean -configFiles=flyway-sit.conf
+  
+  flyway-clean:eh-stg:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/eh && pwd && flyway clean -configFiles=flyway-stg.conf
+
+  flyway-clean:eh-prod:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/eh && pwd && flyway clean -configFiles=flyway-prod.conf
+  
+  flyway-clean:nh-dev:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/nh && pwd && flyway clean -configFiles=flyway-dev.conf
+  
+  flyway-clean:nh-sit:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/nh && pwd && flyway clean -configFiles=flyway-sit.conf
+  
+  flyway-clean:nh-stg:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/nh && pwd && flyway clean -configFiles=flyway-stg.conf
+
+  flyway-clean:nh-prod:
+    desc: Run Flyway migrations (schema)
+    cmds:
+      - cd ./database/nh && pwd && flyway clean -configFiles=flyway-prod.conf
