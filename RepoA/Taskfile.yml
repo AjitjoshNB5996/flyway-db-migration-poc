@@ -1,5 +1,6 @@
 version: '3'
 
+
 tasks:
   flyway-migrate:eh-dev:
     desc: Run Flyway migrations (schema)
